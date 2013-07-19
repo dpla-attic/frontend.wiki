@@ -1,1 +1,1 @@
-Welcome to the frontend wiki!sss
+[Release History](https://github.com/dpla/frontend/wiki/Release-History)
