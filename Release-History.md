@@ -1,7 +1,12 @@
-## v10.3 - July 19, 2013
+### v10.5.1 - July 30, 2013
+
+* Add new DPLAFest home page image
+
+### v10.4 - July 23, 2013
+
+* Add DPLAFest menu link ([5323](https://cyber.law.harvard.edu/projectmanagement/issues/5323))
+
+### v10.3 - July 19, 2013
 
 * Alphabetical sorting by title in the search results page (based on the first title field in each record)
 
-## v10.4 - July 23, 2013
-
-* Add DPLAFest menu link ([5323](https://cyber.law.harvard.edu/projectmanagement/issues/5323))
