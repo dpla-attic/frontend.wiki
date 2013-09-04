@@ -1,3 +1,11 @@
+### v10.5.3 - September 4, 2013
+
+* Add Jobs menu item
+
+### v10.5.2 - August 20, 2013
+
+* Remove state-level markers from detailed maps
+
 ### v10.5.1 - July 30, 2013
 
 * Add new DPLAFest home page image
