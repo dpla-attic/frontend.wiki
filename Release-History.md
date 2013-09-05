@@ -1,3 +1,7 @@
+### v10.5.4.1 - September 5, 2013
+
+* Grid-based map marker loading
+
 ### v10.5.3 - September 4, 2013
 
 * Add Jobs menu item
