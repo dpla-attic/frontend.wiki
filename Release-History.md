@@ -1,3 +1,8 @@
+### v10.5.4.2 - September 11, 2013
+
+* Tweak grid configuration (now 3x5)
+* Fix state-level display of Iowa and Arkansas data on map
+
 ### v10.5.4.1 - September 5, 2013
 
 * Grid-based map marker loading
