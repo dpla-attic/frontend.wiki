@@ -1,3 +1,7 @@
+### v10.5.4.3 - September 12, 2013
+
+* Enable sorting by date
+
 ### v10.5.4.2 - September 11, 2013
 
 * Tweak grid configuration (now 3x5)
