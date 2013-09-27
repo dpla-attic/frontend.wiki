@@ -1,3 +1,7 @@
+### v10.5.4.5 - September 27, 2013
+
+* Tweak grid configuration (use grid method to most detailed zoom level)
+
 ### v10.5.4.3 - September 12, 2013
 
 * Enable sorting by date
