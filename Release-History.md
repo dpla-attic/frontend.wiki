@@ -1,3 +1,10 @@
+### v10.5.5 - October 9, 2013
+
+* 5653 - Add two items to the secondary nav (Donate and Teaching Tools)
+* 5950 - Change "Provider" label on item detail page to "Partner"
+* 5410 - Location facet list does not have "more" link if no countries
+* 5401 - Front-end app throws a generic Rails HTTP 500 when search is down or times out
+
 ### v10.5.4.5 - September 27, 2013
 
 * Tweak grid configuration (use grid method to most detailed zoom level)
@@ -34,4 +41,3 @@
 ### v10.3 - July 19, 2013
 
 * Alphabetical sorting by title in the search results page (based on the first title field in each record)
-
