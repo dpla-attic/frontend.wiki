@@ -1,4 +1,4 @@
-### v10.5.5 - October 9, 2013
+### v10.6 - October 9, 2013
 
 * 5653 - Add two items to the secondary nav (Donate and Teaching Tools)
 * 5950 - Change "Provider" label on item detail page to "Partner"
