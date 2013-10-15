@@ -1,3 +1,7 @@
+### v10.6.2 - October 15, 2013
+
+* Update "Donate" button styling and relocated "Teaching Tools" in the secondary nav
+
 ### v10.6.1 - October 9, 2013
 
 * 5653 - Add two items to the secondary nav (Donate and Teaching Tools)
