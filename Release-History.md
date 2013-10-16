@@ -1,3 +1,11 @@
+### v11.0.1 - October 16, 2013
+
+* Fix bugs related to facet resizing on Bookshelf page
+
+### v11.0 - October 15, 2013
+
+* Add Bookshelf
+
 ### v10.6.2 - October 15, 2013
 
 * Update "Donate" button styling and relocated "Teaching Tools" in the secondary nav
