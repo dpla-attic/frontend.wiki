@@ -1,3 +1,9 @@
+### v11.0.2 - October 21, 2013
+
+* Fixed more bugs related to facet resizing on Bookshelf page
+* Tweaked styling of Donate button
+* Added "Community Reps" menu item
+
 ### v11.0.1 - October 16, 2013
 
 * Fix bugs related to facet resizing on Bookshelf page
