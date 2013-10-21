@@ -3,6 +3,7 @@
 * Fixed more bugs related to facet resizing on Bookshelf page
 * Tweaked styling of Donate button
 * Added "Community Reps" menu item
+* Changed language describing book dimensions in Bookshelf
 
 ### v11.0.1 - October 16, 2013
 
