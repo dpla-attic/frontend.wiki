@@ -1,3 +1,8 @@
+### v11.0.3 - October 22, 2013
+
+* Fix bug in Bookshelf when multiple filters in the same facet selected
+* Don't display broken images in Bookshelf related items
+
 ### v11.0.2 - October 21, 2013
 
 * Fixed more bugs related to facet resizing on Bookshelf page
