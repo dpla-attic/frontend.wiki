@@ -1,3 +1,7 @@
+### v11.0.4 - October 28, 2013
+
+* Remove DPLAFest slide from the home page
+
 ### v11.0.3 - October 22, 2013
 
 * Fix bug in Bookshelf when multiple filters in the same facet selected
