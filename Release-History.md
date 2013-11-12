@@ -1,3 +1,8 @@
+### v11.0.5 - Nov 12, 2013
+
+* Remove Google Analytics key from source control
+* Disable subject facets on front end
+
 ### v11.0.4 - October 28, 2013
 
 * Remove DPLAFest slide from the home page
