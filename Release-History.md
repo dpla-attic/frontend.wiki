@@ -1,4 +1,4 @@
-### v11.0.6 - Nov 22, 2013
+### v11.0.7 - Nov 22, 2013
 
 * Change bookshelf item queries to explicitly request JSON versions of items
 * Updated documentation and git configuration to simplify setup process
