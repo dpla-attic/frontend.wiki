@@ -1,3 +1,8 @@
+### v11.0.6 - Nov 22, 2013
+
+* Change bookshelf item queries to explicitly request JSON versions of items
+* Updated documentation and git configuration to simplify setup process
+
 ### v11.0.5 - Nov 12, 2013
 
 * Remove Google Analytics key from source control
