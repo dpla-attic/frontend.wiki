@@ -2,6 +2,7 @@
 
 * Change bookshelf item queries to explicitly request JSON versions of items
 * Updated documentation and git configuration to simplify setup process
+* Enable retrieving JSON data for an item by appending ".json" to the URL
 
 ### v11.0.5 - Nov 12, 2013
 
