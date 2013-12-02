@@ -2,6 +2,7 @@
 
 * Update secondary navigation (#6518, #6444, #6376)
 * Increase number of apps per page from 6 to 12 (#6415)
+* Change "Owning Institution" label to "Contributing Institution" (#6382)
 
 ### v11.0.7 - Nov 22, 2013
 
