@@ -1,3 +1,8 @@
+### v11.0.8 - Dec 2, 2013
+
+* Update secondary navigation (#6518, #6444, #6376)
+* Increase number of apps per page from 6 to 12 (#6415)
+
 ### v11.0.7 - Nov 22, 2013
 
 * Change bookshelf item queries to explicitly request JSON versions of items
