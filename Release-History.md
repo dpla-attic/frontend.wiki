@@ -1,3 +1,7 @@
+### v11.0.9 - Dec 12, 2013
+
+* Re-enable subject facets
+
 ### v11.0.8 - Dec 2, 2013
 
 * Update secondary navigation (#6518, #6444, #6376)
