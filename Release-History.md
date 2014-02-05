@@ -1,3 +1,7 @@
+### v11.0.10 - Feb 5, 2014
+
+* Update favicons
+
 ### v11.0.9 - Dec 12, 2013
 
 * Re-enable subject facets
