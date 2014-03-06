@@ -1,3 +1,15 @@
+### v12.2 - March 5, 2014
+
+* Change default sort order for apps
+
+### v12.1 - March 3, 2014
+
+* Add Projects to nav
+
+### v12.0 - Feb 21, 2014
+
+* Update link to Facebook
+
 ### v11.0.10 - Feb 5, 2014
 
 * Update favicons
