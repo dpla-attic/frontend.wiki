@@ -1,3 +1,7 @@
+### v13.0 - April 4, 2014
+
+* Change link to Benjamin Sewell Blake ("jumping boy") image
+
 ### v12.2 - March 5, 2014
 
 * Change default sort order for apps
