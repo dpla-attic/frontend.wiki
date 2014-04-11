@@ -1,3 +1,7 @@
+### v13.1 - April 10, 2014
+
+* Add link to Tumblr
+
 ### v13.0 - April 4, 2014
 
 * Change link to Benjamin Sewell Blake ("jumping boy") image
