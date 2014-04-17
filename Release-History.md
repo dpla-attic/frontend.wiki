@@ -1,3 +1,7 @@
+### v14.0 - April 17, 2014
+
+* Add OGP/Twitter Card meta tags (fixes [#7268](https://issues.dp.la/issues/7268))
+
 ### v13.1 - April 10, 2014
 
 * Add link to Tumblr
