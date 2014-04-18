@@ -1,4 +1,4 @@
-### v14.0.1 - April 17, 2014
+### v14.0.2 - April 17, 2014
 
 * Add OGP/Twitter Card meta tags (fixes [#7268](https://issues.dp.la/issues/7268))
 * Update Rails to 3.2.17
