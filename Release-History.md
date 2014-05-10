@@ -1,3 +1,7 @@
+### v15.0 - May 10, 2014
+
+* Update nav for new DPLA WordPress information architecture
+
 ### v14.0.2 - April 17, 2014
 
 * Add OGP/Twitter Card meta tags (fixes [#7268](https://issues.dp.la/issues/7268))
