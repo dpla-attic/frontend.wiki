@@ -7,7 +7,7 @@
 
 Upgrading:
 
-1. Before merging the new branch, backup any of the following configuration files you have in your current version:
+Step 1. Before merging the new branch, backup any of the following configuration files you have in your current version:
 
 ```
 config/settings.yml
@@ -19,9 +19,9 @@ config/settings/#{environment}.local.yml
 config/environments/#{environment}.local.yml
 ```
 
-2. After merging the new branch, create a file at `config/settings.local.yml` if you do not already have one.  Edit this file, using `config/settings.local.yml.example` as an example.  You may need to refer to the files you backed up in step 1.  If the same settings variable has been defined in more than one of your backed-up files, refer to the list above; files lower on the list override those higher on the list.
+Step 2. After merging the new branch, create a file at `config/settings.local.yml` if you do not already have one.  Edit this file, using `config/settings.local.yml.example` as an example.  You may need to refer to the files you backed up in step 1.  If the same settings variable has been defined in more than one of your backed-up files, refer to the list above; files lower on the list override those higher on the list.
 
-3. Delete any of the following files that remain:
+Step 3. Delete any of the following files that remain:
 
 ```
 config/settings/#{environment}.yml
