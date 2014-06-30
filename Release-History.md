@@ -1,3 +1,10 @@
+### [v16.0](../../releases/tag/v16.0) - Jun 30, 2014
+
+* Fixed error message ([#7572](https://issues.dp.la/issues/7572))
+* removed double periods in item descriptions ([#7535](https://issues.dp.la/issues/7535))
+* Refactored yml config files and removed unused settings variables ([#7571](https://issues.dp.la/issues/7571))
+* Added `config.log_level = :debug` to development.rb
+
 ### v15.0 - May 10, 2014
 
 * Update nav for new DPLA WordPress information architecture
