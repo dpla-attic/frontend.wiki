@@ -4,6 +4,7 @@
 * removed double periods in item descriptions ([#7535](https://issues.dp.la/issues/7535))
 * Refactored yml config files and removed unused settings variables ([#7571](https://issues.dp.la/issues/7571))
 * Added `config.log_level = :debug` to development.rb
+* Represent entire US on map (7276)
 
 Upgrading:
 
