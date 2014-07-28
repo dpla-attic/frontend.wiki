@@ -1,3 +1,7 @@
+### [v17.2](../../releases/tag/v17.2) - Jul 27, 2014
+
+* Updated hasView to parse array of hashes ([#7610](https://issues.dp.la/issues/7610))
+
 ### [v17.1](../../releases/tag/v17.1) - Jul 24, 2014
 
 * Reverted changes to map zoom level (7276)
