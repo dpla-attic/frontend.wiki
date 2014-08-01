@@ -2,20 +2,20 @@
 
 * Updated isShownAt to parse array of strings ([#7611](https://issues.dp.la/issues/7610))
 
-### [v17.2](../../releases/tag/v17.2) - Jul 27, 2014
+### [v17.2](../releases/tag/v17.2) - Jul 27, 2014
 
 * Updated hasView to parse array of hashes ([#7610](https://issues.dp.la/issues/7610))
 
-### [v17.1](../../releases/tag/v17.1) - Jul 24, 2014
+### [v17.1](../releases/tag/v17.1) - Jul 24, 2014
 
 * Reverted changes to map zoom level (7276)
 
-### [v17.0](../../releases/tag/v17.0) - Jul 24, 2014
+### [v17.0](../releases/tag/v17.0) - Jul 24, 2014
 
 * Added tutorials to help menu ([#7566](https://issues.dp.la/issues/7566))
 * MAPV3.1 intermediateProvider and rights ([#7592](https://issues.dp.la/issues/7592))
 
-### [v16.0](../../releases/tag/v16.0) - Jun 30, 2014
+### [v16.0](../releases/tag/v16.0) - Jun 30, 2014
 
 * Fixed error message ([#7572](https://issues.dp.la/issues/7572))
 * removed double periods in item descriptions ([#7535](https://issues.dp.la/issues/7535))
