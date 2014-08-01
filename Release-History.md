@@ -1,4 +1,4 @@
-### [v17.3](../../releases/tag/v17.3) - Aug 1, 2014
+### [v17.3](../releases/tag/v17.3) - Aug 1, 2014
 
 * Updated isShownAt to parse array of strings ([#7611](https://issues.dp.la/issues/7610))
 
