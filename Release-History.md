@@ -1,3 +1,9 @@
+### [v18.0](../releases/tag/v18.0) - Aug 25, 2014
+
+* Added functionality to refine searches using the new `admin.contributingInstitution` field and facet.  `admin.contributingInstitution` aggregates `dataProvider` and `intermediateProvider`.
+
+* Added awesome print gem to assist with testing and development (test group only).
+
 ### [v17.3](../releases/tag/v17.3) - Aug 1, 2014
 
 * Updated isShownAt to parse array of strings ([#7611](https://issues.dp.la/issues/7610))
