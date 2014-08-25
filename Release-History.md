@@ -1,6 +1,6 @@
 ### [v18.0](../releases/tag/v18.0) - Aug 25, 2014
 
-* Added functionality to refine searches using the new `admin.contributingInstitution` field and facet.  `admin.contributingInstitution` aggregates `dataProvider` and `intermediateProvider`.
+* Added functionality to refine searches using the new `admin.contributingInstitution` field and facet.  `admin.contributingInstitution` aggregates `dataProvider` and `intermediateProvider` ([#7596](https://issues.dp.la/issues/7596))
 
 * Added awesome print gem to assist with testing and development (test group only).
 
