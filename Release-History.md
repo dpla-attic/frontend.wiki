@@ -1,3 +1,9 @@
+### [v19.0.0](../releases/tag/v19.0.0) - Sep 2, 2014
+
+* Change mapping of Format to `sourceResource.format` ([#7637](https://issues.dp.la/issues/7637))
+
+Starting with Release 19.0.0, release names will follow the [Semantic Versioning](http://semver.org/) standard.
+
 ### [v18.0](../releases/tag/v18.0) - Aug 25, 2014
 
 * Added functionality to refine searches using the new `admin.contributingInstitution` field and facet.  `admin.contributingInstitution` aggregates `dataProvider` and `intermediateProvider` ([#7596](https://issues.dp.la/issues/7596))
