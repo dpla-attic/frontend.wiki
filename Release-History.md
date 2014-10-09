@@ -1,3 +1,8 @@
+### [v19.0.1](../releases/tag/v19.0.1) - Oct 9, 2014
+
+* Remove "Welcome" from home page `<meta>` and `<title>` tags (task[#7666](https://issues.dp.la/issues/7666), pull request [#36](https://github.com/dpla/frontend/pull/36))
+* Add `<meta>` description tag to home page (task [#7667](https://issues.dp.la/issues/7667), pull request [#36](https://github.com/dpla/frontend/pull/36))
+
 ### [v19.0.0](../releases/tag/v19.0.0) - Sep 2, 2014
 
 * Change mapping of Format to `sourceResource.format` ([#7637](https://issues.dp.la/issues/7637))
