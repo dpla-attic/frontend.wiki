@@ -1,3 +1,8 @@
+### [v19.0.2](../releases/tag/v19.0.2) - Oct 16, 2014
+
+* Request up to 50 items at a time when generating lists (#task [#7620](https://issues.dp.la/issues/7620), pull request [#34](https://github.com/dpla/frontend/pull/34))
+* Add "GIF IT UP" link to "Get Involved" dropdown menu (#task [#7721](https://issues.dp.la/issues/7721), pull request [#38](https://github.com/dpla/frontend/pull/38))
+
 ### [v19.0.1](../releases/tag/v19.0.1) - Oct 9, 2014
 
 * Remove "Welcome" from home page `<meta>` and `<title>` tags (task[#7666](https://issues.dp.la/issues/7666), pull request [#36](https://github.com/dpla/frontend/pull/36))
