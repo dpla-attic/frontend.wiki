@@ -1,6 +1,8 @@
-### [v19.1.0](../releases/tag/v19.1.0) - November 5, 2014
+### [v19.1.1](../releases/tag/v19.1.1) - November 6, 2014
 
 * Add turnout gem for maintenance mode
+* Update gems
+* Compact description field to remove `nil` elements
 
 ### [v19.0.2](../releases/tag/v19.0.2) - Oct 16, 2014
 
