@@ -1,3 +1,7 @@
+### [v19.1.0](../releases/tag/v19.1.0) - November 5, 2014
+
+* Add turnout gem for maintenance mode
+
 ### [v19.0.2](../releases/tag/v19.0.2) - Oct 16, 2014
 
 * Request up to 50 items at a time when generating lists (#task [#7620](https://issues.dp.la/issues/7620), pull request [#34](https://github.com/dpla/frontend/pull/34))
