@@ -1,3 +1,10 @@
+### [v20.0.0](../releases/tag/v20.0.0) - January 13, 2015
+* Use S3 for storage of assets app library assets
+
+### [v19.1.2](../releases/tag/v19.1.2) - December 24, 2014
+* Update gems
+* Update carousel links and images.
+
 ### [v19.1.1](../releases/tag/v19.1.1) - November 6, 2014
 
 * Add turnout gem for maintenance mode
