@@ -1,3 +1,6 @@
+### [v20.0.2](../releases/tag/v20.0.2) - January 26, 2015
+* Update DPLAfest 2015 link
+
 ### [v20.0.1](../releases/tag/v20.0.1) - January 22, 2015
 * Update DPLA 'Get Involved' nav
 
