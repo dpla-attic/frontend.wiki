@@ -1,3 +1,6 @@
+### [v20.0.3](../releases/tag/v20.0.3) - March 3, 2015
+* Add DPLAFest 2015 to carousel slider (fixes #7787)
+
 ### [v20.0.2](../releases/tag/v20.0.2) - January 26, 2015
 * Update DPLAfest 2015 link
 
