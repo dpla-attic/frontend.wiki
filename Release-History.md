@@ -2,6 +2,9 @@
 * Render displayDates when sourceResource.date is Array
 * Change nav link
 
+### [v20.0.4](../releases/tag/v20.0.4) - April 21, 2015
+* Remove DPLAFest 2015 from carousel slider
+
 ### [v20.0.3](../releases/tag/v20.0.3) - March 3, 2015
 * Add DPLAFest 2015 to carousel slider (fixes #7787)
 
