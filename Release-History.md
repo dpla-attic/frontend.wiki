@@ -1,3 +1,6 @@
+### [v20.0.6](../releases/tag/v20.0.6) - May 22, 2015
+* Change nav link
+
 ### [v20.0.5](../releases/tag/v20.0.5) - May 14, 2015
 * Render displayDates when sourceResource.date is Array
 * Change nav link
