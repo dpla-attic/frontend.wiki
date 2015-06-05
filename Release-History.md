@@ -1,8 +1,8 @@
 ### [v20.0.7](../releases/tag/v20.0.7) - June 5, 2015
-* Add map instructions (#task [#7759](https://issues.dp.la/issues/7759))
-* Show facets by default on map and timeline (#task [#7756](https://issues.dp.la/issues/7756))
-* Remove border around search results explanations (#task [#7761](https://issues.dp.la/issues/7761))
-* Add tooltips to search view icons (#task [#7752](https://issues.dp.la/issues/7752))
+* Add map instructions (task [#7759](https://issues.dp.la/issues/7759))
+* Show facets by default on map and timeline (task [#7756](https://issues.dp.la/issues/7756))
+* Remove border around search results explanations (task [#7761](https://issues.dp.la/issues/7761))
+* Add tooltips to search view icons (task [#7752](https://issues.dp.la/issues/7752))
 
 ### [v20.0.6](../releases/tag/v20.0.6) - May 22, 2015
 * Change nav link
