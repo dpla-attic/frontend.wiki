@@ -1,3 +1,6 @@
+### [v20.0.8](../releases/tag/v20.0.8) - June 9, 2015
+* Fix map layout on mobile
+
 ### [v20.0.7](../releases/tag/v20.0.7) - June 5, 2015
 * Add map instructions (task [#7759](https://issues.dp.la/issues/7759))
 * Show facets by default on map and timeline (task [#7756](https://issues.dp.la/issues/7756))
