@@ -1,3 +1,8 @@
+### [v20.1.0](../releases/tag/v20.1.0) - July 15, 2015
+
+* Fix devise and better_errors versions in Gemfile. ([#7841](https://issues.dp.la/issues/7841))
+* Remove facets from bookshelf query. ([#7842](https://issues.dp.la/issues/7842))
+
 ### [v20.0.8](../releases/tag/v20.0.8) - June 9, 2015
 * Fix map layout on mobile
 
