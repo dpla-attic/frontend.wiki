@@ -1,3 +1,8 @@
+### [v20.1.1](../releases/tag/v20.1.1) - Aug 6, 2015
+
+* Fix missing property error in Coffeescript file
+* Make bookshelf endpoint reject high page numbers
+
 ### [v20.1.0](../releases/tag/v20.1.0) - July 15, 2015
 
 * Fix devise and better_errors versions in Gemfile. ([#7841](https://issues.dp.la/issues/7841))
