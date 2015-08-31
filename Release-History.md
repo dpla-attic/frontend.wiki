@@ -1,3 +1,10 @@
+### [v20.1.4](../releases/tag/v20.1.4) - Aug 31, 2015
+
+* Ensure page limits are only enforced on bookshelf (fixes [#7915](https://issues.dp.la/issues/7915))
+* Change drop-down for 'Collection Curation Corps' (fixes [#7895](https://issues.dp.la/issues/7895))
+* Pin rails_config to version 0.4.0
+
+
 ### [v20.1.1](../releases/tag/v20.1.1) - Aug 6, 2015
 
 * Fix missing property error in Coffeescript file
