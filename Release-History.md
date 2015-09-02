@@ -1,3 +1,7 @@
+### [v20.1.5](../releases/tag/v20.1.5) - Sep 2, 2015
+
+* Pin `rails-backbone` to `~> 0.9.10` (fixes [#7954](https://issues.dp.la/issues/7954))
+
 ### [v20.1.4](../releases/tag/v20.1.4) - Aug 31, 2015
 
 * Ensure page limits are only enforced on bookshelf (fixes [#7915](https://issues.dp.la/issues/7915))
