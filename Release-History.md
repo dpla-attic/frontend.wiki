@@ -1,3 +1,7 @@
+### [v20.1.6](../releases/tag/v20.1.6) - Sep 10, 2015
+
+* Edit nav menu (fixes [#7988](https://issues.dp.la/issues/7988))
+
 ### [v20.1.5](../releases/tag/v20.1.5) - Sep 2, 2015
 
 * Pin `rails-backbone` to `~> 0.9.10` (fixes [#7954](https://issues.dp.la/issues/7954))
