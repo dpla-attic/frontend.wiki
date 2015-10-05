@@ -1,3 +1,10 @@
+### [v20.2.0](../releases/tag/v20.2.0) - Oct 5, 2015
+
+* Tighten fog-related dependencies
+* Remove capistrano-deploy from Gemfile (refs [#7840](https://issues.dp.la/issues/7840))
+* Changes to top-level menu items (fixes [#8054](https://issues.dp.la/issues/8054))
+* Remove obsolete files (fixes [#7840](https://issues.dp.la/issues/7840))
+
 ### [v20.1.6](../releases/tag/v20.1.6) - Sep 10, 2015
 
 * Edit nav menu (fixes [#7988](https://issues.dp.la/issues/7988))
