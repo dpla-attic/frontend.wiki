@@ -1,6 +1,6 @@
 ### [v20.2.1](../releases/tag/v20.2.1) - Oct 16, 2015
 
-* Set default thumbnail for `sourceResource.type='moving image'` (refs [#8080](https://issues.dp.la/issues/8080)
+* Set default thumbnail for `sourceResource.type='moving image'` (fixes [#8080](https://issues.dp.la/issues/8080))
 
 ### [v20.2.0](../releases/tag/v20.2.0) - Oct 5, 2015
 
