@@ -1,3 +1,7 @@
+### [v20.3.1](../releases/tag/v20.3.1) - Oct 20, 2015
+
+* Fix outreach link in education menu
+
 ### [v20.3.0](../releases/tag/v20.3.0) - Oct 20, 2015
 
 * Add Primary Source Sets slide to slide deck
