@@ -1,3 +1,8 @@
+### [v20.3.0](../releases/tag/v20.3.0) - Oct 20, 2015
+
+* Add Primary Source Sets slide to slide deck
+* Add Education menu
+
 ### [v20.2.1](../releases/tag/v20.2.1) - Oct 16, 2015
 
 * Set default thumbnail for `sourceResource.type='moving image'` (fixes [#8080](https://issues.dp.la/issues/8080))
