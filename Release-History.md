@@ -1,3 +1,12 @@
+### [v20.4.1](../releases/tag/v20.0.1) - Nov 10, 2015
+
+* Hyperlink item thumbnails
+
+### [v20.4.0](../releases/tag/v20.4.0) - Nov 4, 2015
+
+* Add date to search results
+* Remove assets gem
+
 ### [v20.3.1](../releases/tag/v20.3.1) - Oct 20, 2015
 
 * Fix outreach link in education menu
