@@ -1,3 +1,7 @@
+### [v20.4.2](../releases/tag/v20.0.2) - Dec 7, 2015
+
+* Update menu
+
 ### [v20.4.1](../releases/tag/v20.0.1) - Nov 10, 2015
 
 * Hyperlink item thumbnails
