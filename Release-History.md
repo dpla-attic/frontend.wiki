@@ -1,3 +1,7 @@
+### [v20.4.3](../releases/tag/v20.0.3) - Dec 21, 2015
+
+* Add slide to homepage slideshow
+
 ### [v20.4.2](../releases/tag/v20.0.2) - Dec 7, 2015
 
 * Update menu
