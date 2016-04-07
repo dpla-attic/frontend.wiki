@@ -1,3 +1,7 @@
+### [v20.4.6](../releases/tag/v20.4.6) - Apr 7, 2016
+
+* Update nav menu
+
 ### [v20.4.5](../releases/tag/v20.4.5) - Jan 28, 2016
 
 * Ensure edm:object values are HTTP(S) URIs when building thumbnails
