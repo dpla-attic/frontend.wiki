@@ -1,3 +1,7 @@
+### [v21.0.0](../releases/tag/v21.0.0) - Apr 21, 2016
+
+* Add thumbnail proxy support
+
 ### [v20.4.6](../releases/tag/v20.4.6) - Apr 7, 2016
 
 * Update nav menu
