@@ -1,3 +1,7 @@
+### [v21.1.1](../releases/tag/v21.0.1) - May 10, 2016
+
+* Remove DPLAfest 2016 slide from homepage slideshow
+
 ### [v21.0.0](../releases/tag/v21.0.0) - Apr 21, 2016
 
 * Add thumbnail proxy support
