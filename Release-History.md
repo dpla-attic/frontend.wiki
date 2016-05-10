@@ -1,6 +1,10 @@
-### [v21.1.1](../releases/tag/v21.0.1) - May 10, 2016
+### [v21.1.1](../releases/tag/v21.1.1) - May 10, 2016
 
 * Remove DPLAfest 2016 slide from homepage slideshow
+
+### [v21.1.0](../releases/tag/v21.1.0) - May 4, 2016
+
+* Make verification of api's SSL cert optional
 
 ### [v21.0.0](../releases/tag/v21.0.0) - Apr 21, 2016
 
