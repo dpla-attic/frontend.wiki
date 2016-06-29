@@ -1,3 +1,5 @@
+### As of Jun 29, 2016, release notes can be found in the [Changelog](https://github.com/dpla/frontend/blob/develop/Changelog.md).
+
 ### [v21.1.1](../releases/tag/v21.1.1) - May 10, 2016
 
 * Remove DPLAfest 2016 slide from homepage slideshow
